@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#3C0A0E">
+<title>乔迁之喜 · 邀请函</title>
+<meta name="description" content="新居落成，谨备薄酌，敬邀光临。诚邀您参加我的乔迁之喜，共叙家常，同贺新居。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="乔迁之喜 · 诚邀光临">
+<meta property="og:description" content="新居落成，谨备薄酌，敬邀光临。诚邀您参加我的乔迁之喜，共叙家常，同贺新居。">
+<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NsjzbAkWQoNvEaxfbp9cY6Tnnqe">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta itemprop="name" content="乔迁之喜 · 诚邀光临">
+<meta itemprop="description" content="新居落成，谨备薄酌，敬邀光临。诚邀您参加我的乔迁之喜，共叙家常，同贺新居。">
+<meta itemprop="image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NsjzbAkWQoNvEaxfbp9cY6Tnnqe">
+<link rel="image_src" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NsjzbAkWQoNvEaxfbp9cY6Tnnqe">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap">
+<style>
+  :root{
+    --red-deep:#360709;
+    --gold:#D9B36C;
+    --gold-light:#F4E4C1;
+    --cream:#F8F2E6;
+    --line:rgba(217,179,108,.34);
+    --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:var(--serif);
+    color:var(--cream);
+    background:linear-gradient(180deg,#4A0A0E 0%,#360709 46%,#240506 100%);
+    overflow-x:hidden;
+    overscroll-behavior-y:none;
+    -webkit-font-smoothing:antialiased;
+  }
+  button{font-family:inherit;border:0;background:none;color:inherit;cursor:pointer}
+
+  /* 背景层 */
+  .bg{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .lattice{
+    position:absolute;inset:0;opacity:.4;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(217,179,108,.12) 0 1px, transparent 1px 34px),
+      repeating-linear-gradient(0deg, rgba(217,179,108,.12) 0 1px, transparent 1px 34px);
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.18) 34%, rgba(0,0,0,0) 60%);
+            mask-image:linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.18) 34%, rgba(0,0,0,0) 60%);
+  }
+  .petals{position:absolute;inset:0;overflow:hidden}
+  .petals span{
+    position:absolute;top:-6vh;width:5px;height:5px;
+    background:var(--gold-light);opacity:.45;transform:rotate(45deg);
+    animation:fall linear infinite;
+  }
+  @keyframes fall{
+    0%{transform:translateY(0) rotate(45deg);opacity:0}
+    14%{opacity:.5}
+    100%{transform:translateY(108vh) translateX(20px) rotate(225deg);opacity:0}
+  }
+
+  /* 每一屏 */
+  .screen{
+    position:relative;z-index:1;
+    min-height:100vh;min-height:100svh;
+    display:flex;flex-direction:column;
+    align-items:center;justify-content:center;
+    padding:calc(26px + env(safe-area-inset-top)) 18px calc(26px + env(safe-area-inset-bottom));
+    overflow:hidden;
+  }
+  .screen + .screen{border-top:1px solid rgba(217,179,108,.12)}
+
+  /* 入场（纯 CSS，不依赖脚本，避免内容被隐藏） */
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .rv{animation:rise .85s cubic-bezier(.22,.9,.24,1) both}
+  .rv.d1{animation-delay:.1s}
+  .rv.d2{animation-delay:.22s}
+  .rv.d3{animation-delay:.34s}
+  .rv.d4{animation-delay:.46s}
+
+  /* ---------- 第一屏：请帖卡 ---------- */
+  .poster{
+    position:relative;z-index:1;
+    width:100%;max-width:430px;
+    padding:24px 20px 20px;
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, rgba(58,8,12,.72), rgba(40,5,7,.8) 55%, rgba(28,4,5,.86));
+    box-shadow:0 18px 48px rgba(0,0,0,.32);
+  }
+  .frame{position:absolute;inset:7px;border:1px solid rgba(217,179,108,.15);pointer-events:none}
+  .frame i{position:absolute;width:13px;height:13px;border:1px solid var(--gold)}
+  .frame i:nth-child(1){top:-1px;left:-1px;border-right:0;border-bottom:0}
+  .frame i:nth-child(2){top:-1px;right:-1px;border-left:0;border-bottom:0}
+  .frame i:nth-child(3){bottom:-1px;left:-1px;border-right:0;border-top:0}
+  .frame i:nth-child(4){bottom:-1px;right:-1px;border-left:0;border-top:0}
+
+  .eyebrow{
+    text-align:center;font-size:10px;letter-spacing:.52em;text-indent:.52em;
+    color:rgba(244,228,193,.55);
+  }
+  .eyebrow::after{
+    content:"";display:block;width:24px;height:1px;margin:9px auto 0;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  }
+
+  .title{
+    margin:14px 0 0;
+    text-align:center;
+    font-size:clamp(38px,12vw,52px);
+    font-weight:700;letter-spacing:.2em;text-indent:.2em;line-height:1.25;
+    background:linear-gradient(160deg,#FFF3DB 0%,var(--gold-light) 28%,#D9B36C 60%,#B98C3F 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 4px 12px rgba(217,179,108,.22));
+  }
+  .sub{
+    text-align:center;margin-top:7px;
+    font-size:11.5px;letter-spacing:.4em;text-indent:.4em;
+    color:rgba(244,228,193,.66);
+  }
+
+  /* 首屏关键信息 */
+  .info{
+    margin-top:16px;
+    border-top:1px solid rgba(217,179,108,.26);
+  }
+  .row{display:flex;gap:10px;padding:10px 2px;align-items:flex-start}
+  .row + .row{border-top:1px dashed rgba(217,179,108,.16)}
+  .k{
+    flex:0 0 3.15em;padding-top:3px;
+    font-size:10.5px;letter-spacing:.22em;
+    color:rgba(217,179,108,.82);
+  }
+  .v{flex:1;font-size:13.5px;line-height:1.6;letter-spacing:.02em;color:var(--cream)}
+  .v.dim{color:rgba(244,228,193,.4)}
+
+  .sign{margin-top:14px;text-align:center}
+  .sign-name{font-size:13.5px;letter-spacing:.16em;color:rgba(248,242,230,.85)}
+  .sign-sub{display:block;margin-top:5px;font-size:10px;letter-spacing:.3em;text-indent:.3em;color:rgba(217,179,108,.58)}
+  .seal{
+    width:46px;height:46px;margin:11px auto 0;
+    display:grid;place-items:center;
+    background:linear-gradient(150deg,#B3232A,#7E1017);
+    border:1px solid rgba(244,228,193,.45);
+    color:var(--gold-light);font-size:21px;font-weight:700;line-height:1;
+    transform:rotate(-7deg);border-radius:3px;
+    box-shadow:0 6px 16px rgba(0,0,0,.4), inset 0 0 0 2px rgba(244,228,193,.16);
+  }
+
+  .hint{
+    position:absolute;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom));
+    display:flex;flex-direction:column;align-items:center;gap:5px;
+    font-size:10px;letter-spacing:.3em;color:rgba(244,228,193,.45);text-indent:.3em;
+    animation:bob 2.4s ease-in-out infinite;
+  }
+  .hint svg{width:12px;height:12px;stroke:rgba(244,228,193,.5)}
+  @keyframes bob{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-6px);opacity:1}}
+
+  /* ---------- 第二屏：邀请语 ---------- */
+  .invite{text-align:center;background:linear-gradient(180deg,#2A0507,#360709 60%,#2A0507)}
+  .h2{
+    margin:16px 0 0;font-size:clamp(22px,6.2vw,29px);font-weight:600;
+    line-height:1.8;letter-spacing:.08em;
+    background:linear-gradient(180deg,#FFF6E4,#E2C48E);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .divider{display:flex;align-items:center;justify-content:center;gap:9px;margin:18px 0 22px}
+  .divider i{display:block;width:40px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .divider b{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);opacity:.85}
+  .letter{
+    max-width:22em;margin:0 auto;
+    font-size:14px;line-height:2.3;letter-spacing:.04em;
+    color:rgba(248,242,230,.82);text-align:justify;
+  }
+  .letter p{margin:0 0 .6em}
+  .letter .em{color:var(--gold-light)}
+  .poem{
+    margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:.24em;text-indent:.24em;
+    color:rgba(244,228,193,.55);
+  }
+
+  /* ---------- 第三屏：到访信息 ---------- */
+  .detail{background:linear-gradient(180deg,#2A0507,#1F0405)}
+  .card{
+    width:100%;max-width:430px;
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, rgba(58,8,12,.7), rgba(28,4,5,.85));
+    padding:22px 20px 18px;
+    margin-top:18px;
+  }
+  .addr-label{font-size:10px;letter-spacing:.4em;text-indent:.4em;color:rgba(217,179,108,.7);text-align:center}
+  .addr{
+    margin-top:10px;text-align:center;
+    font-size:15.5px;line-height:1.85;letter-spacing:.03em;
+    color:var(--cream);
+  }
+  .addr.dim{color:rgba(244,228,193,.4)}
+  .splits{height:1px;margin:16px 0;background:linear-gradient(90deg,transparent,rgba(217,179,108,.34),transparent)}
+  .kv{display:flex;gap:10px;padding:7px 0;align-items:flex-start}
+  .kv .k{flex:0 0 3.15em;padding-top:3px}
+  .kv .v{font-size:13px}
+  .tools{display:flex;gap:10px;margin-top:16px}
+  .btn{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:5px;
+    padding:12px 8px;font-size:12.5px;letter-spacing:.14em;text-indent:.14em;
+    border:1px solid rgba(217,179,108,.5);
+    color:var(--gold-light);background:rgba(217,179,108,.05);
+    text-decoration:none;
+  }
+  .btn.primary{
+    background:linear-gradient(150deg,#B3232A,#7E1017);
+    border-color:rgba(244,228,193,.4);color:#FFF4E2;
+    box-shadow:0 6px 14px rgba(0,0,0,.32);
+  }
+  .btn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.6}
+  .note{margin-top:12px;text-align:center;font-size:10.5px;letter-spacing:.14em;color:rgba(248,242,230,.4)}
+
+  /* ---------- 第四屏：结尾 ---------- */
+  .outro{
+    text-align:center;
+    background:radial-gradient(90% 46% at 50% 48%, rgba(156,27,32,.42) 0%, rgba(36,5,6,0) 70%),
+               linear-gradient(180deg,#1F0405 0%,#2E0608 52%,#360709 100%);
+  }
+  .outro-line{
+    font-size:clamp(21px,6vw,28px);letter-spacing:.28em;text-indent:.28em;line-height:2;
+    background:linear-gradient(180deg,#FFF6E4,#E0C08A);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .outro .seal{width:52px;height:52px;font-size:23px;margin-top:16px}
+
+  /* 底部操作条 */
+  .dock{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;
+    padding:12px 18px calc(12px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg, rgba(36,5,6,0), rgba(28,4,5,.94) 40%, #1C0405 100%);
+    transform:translateY(115%);
+    transition:transform .5s cubic-bezier(.22,.9,.24,1);
+  }
+  .dock.show{transform:none}
+  .dock .btn{flex:1}
+
+  /* 填写入口 / 面板 */
+  .edit-fab{
+    position:fixed;right:14px;top:calc(14px + env(safe-area-inset-top));
+    z-index:50;display:none;align-items:center;gap:5px;
+    padding:8px 12px;font-size:11px;letter-spacing:.14em;
+    color:var(--gold-light);background:rgba(28,4,5,.7);
+    border:1px solid rgba(217,179,108,.45);border-radius:2px;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  }
+  .edit-fab.show{display:flex}
+  .edit-fab svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6}
+
+  /* 背景音乐按钮 */
+  .bgm-btn{
+    position:fixed;left:14px;top:calc(14px + env(safe-area-inset-top));
+    z-index:50;width:38px;height:38px;display:flex;align-items:center;justify-content:center;
+    color:rgba(217,179,108,.75);background:rgba(28,4,5,.7);
+    border:1px solid rgba(217,179,108,.45);border-radius:50%;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    transition:color .3s,box-shadow .3s;
+  }
+  .bgm-btn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .bgm-btn.on{color:var(--gold-light);animation:bgmPulse 2.4s ease-in-out infinite}
+  @keyframes bgmPulse{
+    0%,100%{box-shadow:0 0 0 0 rgba(217,179,108,.32)}
+    50%{box-shadow:0 0 0 6px rgba(217,179,108,0)}
+  }
+
+  .sheet-mask{
+    position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:70;
+    opacity:0;pointer-events:none;transition:opacity .3s;
+  }
+  .sheet-mask.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:80;
+    background:linear-gradient(180deg,#3A080C,#240506);
+    border-top:1px solid rgba(217,179,108,.4);
+    padding:18px 20px calc(20px + env(safe-area-inset-bottom));
+    transform:translateY(102%);
+    transition:transform .38s cubic-bezier(.22,.9,.24,1);
+    max-height:92vh;overflow-y:auto;
+  }
+  .sheet.show{transform:none}
+  .sheet-title{font-size:15px;letter-spacing:.18em;color:var(--gold-light);margin:0 0 6px}
+  .sheet-tip{font-size:11.5px;line-height:1.85;color:rgba(248,242,230,.5);margin:0 0 16px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:11px;letter-spacing:.2em;color:rgba(217,179,108,.8);margin-bottom:6px}
+  .field input{
+    width:100%;padding:11px 12px;font-size:14px;font-family:inherit;
+    color:var(--cream);background:rgba(255,246,228,.06);
+    border:1px solid rgba(217,179,108,.28);border-radius:2px;outline:none;
+  }
+  .field input:focus{border-color:rgba(217,179,108,.72);background:rgba(255,246,228,.1)}
+  .field input::placeholder{color:rgba(248,242,230,.28)}
+  .sheet-btns{display:flex;gap:10px;margin-top:16px}
+  .link-box{
+    padding:12px;font-size:12px;line-height:1.75;
+    color:var(--gold-light);background:rgba(255,246,228,.07);
+    border:1px dashed rgba(217,179,108,.45);
+    word-break:break-all;margin-bottom:4px;
+  }
+  .hidden{display:none!important}
+
+  .toast{
+    position:fixed;left:50%;bottom:96px;transform:translate(-50%,12px);
+    padding:10px 20px;font-size:12.5px;letter-spacing:.1em;color:#3A1A06;
+    background:linear-gradient(160deg,#F6E7C4,#D9B36C);border-radius:2px;
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+    z-index:60;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 矮屏收紧 */
+  @media (max-height:730px){
+    .poster{padding:18px 16px 16px}
+    .title{font-size:clamp(34px,10.5vw,44px)}
+    .row{padding:8px 2px}
+    .sign{margin-top:10px}
+    .seal{width:40px;height:40px;font-size:19px;margin-top:8px}
+    .letter{font-size:13px;line-height:2.1}
+  }
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<div class="bg">
+  <div class="lattice"></div>
+  <div class="petals" id="petals"></div>
+</div>
+
+<!-- ===== 第一屏：请帖（关键信息全在这一屏） ===== -->
+<section class="screen cover">
+  <div class="poster">
+    <div class="frame"><i></i><i></i><i></i><i></i></div>
+
+    <div class="eyebrow rv in">HOUSE&nbsp;WARMING</div>
+    <h1 class="title rv">乔迁之喜</h1>
+    <div class="sub rv d1">新居落成 · 敬备薄酌</div>
+
+    <div class="info rv d2">
+      <div class="row">
+        <span class="k">吉 日</span>
+        <span class="v dim" id="dateVal" data-key="date">— 待填写 —</span>
+      </div>
+      <div class="row">
+        <span class="k">时 间</span>
+        <span class="v dim" data-key="time">— 待填写 —</span>
+      </div>
+      <div class="row">
+        <span class="k">新 居</span>
+        <span class="v dim" data-key="address">— 待填写 —</span>
+      </div>
+      <div class="row hidden" id="phoneRow">
+        <span class="k">联 络</span>
+        <span class="v dim" data-key="phone">— 待填写 —</span>
+      </div>
+    </div>
+
+    <div class="sign rv d3">
+      <div class="sign-name" data-key="name">（主人姓名）</div>
+      <span class="sign-sub">携 全 家 敬 邀</span>
+      <div class="seal">囍</div>
+    </div>
+  </div>
+
+  <div class="hint">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+    <span>向上轻滑</span>
+  </div>
+</section>
+
+<!-- ===== 第二屏：邀请语 ===== -->
+<section class="screen invite">
+  <div class="eyebrow rv">邀 请 函</div>
+  <h2 class="h2 rv d1">新居已就<br>灯火可亲</h2>
+  <div class="divider rv d2"><i></i><b></b><i></i></div>
+
+  <div class="letter rv d2">
+    <p>承蒙诸位亲友多年照拂，寒舍已迁新居，<span class="em">谨备薄酌，敬邀光临</span>。愿与君共叙家常，同贺新居之喜。</p>
+    <p>新居不大，好在窗明几净；菜式不繁，图个热气腾腾。届时恭候，恕不另柬。</p>
+  </div>
+
+  <div class="poem rv d3">
+    <span>庭前有月 · 室雅人和</span>
+    <span>一盏清茶 · 待客为欢</span>
+  </div>
+</section>
+
+<!-- ===== 第三屏：结尾 ===== -->
+<section class="screen outro">
+  <div class="outro-line rv">敬备薄酌<br>恭候光临</div>
+  <div class="sign rv d2" style="margin-top:26px">
+    <div class="sign-name" data-key="name">（主人姓名）</div>
+    <span class="sign-sub">携 全 家 敬 邀</span>
+    <div class="seal">囍</div>
+  </div>
+</section>
+
+<!-- 底部操作条（滑过第一屏后浮出） -->
+<div class="dock" id="dock">
+  <button class="btn primary" data-copy>
+    <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M15 5H6a2 2 0 0 0-2 2v9"/></svg>
+    复制地址
+  </button>
+  <a class="btn" data-map href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    查看地图
+  </a>
+</div>
+
+<audio id="bgm" loop preload="auto" playsinline webkit-playsinline
+       src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z69HbLCeYoWF8sxNP0FcZZ2hnAh"></audio>
+
+<button class="bgm-btn" id="bgmBtn" aria-label="背景音乐">
+  <svg viewBox="0 0 24 24"><path d="M9 17.5V6.2l9.5-1.9v11.3"/><circle cx="6.6" cy="17.6" r="2.5"/><circle cx="16.1" cy="15.8" r="2.5"/></svg>
+</button>
+
+<button class="edit-fab" id="editFab">
+  <svg viewBox="0 0 24 24"><path d="M4 20h4L18 10l-4-4L4 16v4z"/><path d="M14.5 5.5l4 4"/></svg>
+  填写内容
+</button>
+
+<div class="sheet-mask" id="mask"></div>
+
+<div class="sheet" id="sheet">
+  <div id="formWrap">
+    <h3 class="sheet-title">填写请帖内容</h3>
+    <p class="sheet-tip">填完点「生成分享链接」，把生成的链接转发给亲友，他们打开就是你填好的版本。星期几会自动算。</p>
+    <div class="field"><label>落款（主人姓名）</label><input id="f-name" placeholder="张伟 携全家" maxlength="24"></div>
+    <div class="field"><label>吉日（日期）</label><input id="f-date" placeholder="2027年1月10日" maxlength="24"></div>
+    <div class="field"><label>入席时间</label><input id="f-time" placeholder="中午 12:00 入席" maxlength="24"></div>
+    <div class="field"><label>新居地址</label><input id="f-address" placeholder="金华市婺城区XX路XX号XX小区3栋1801" maxlength="70"></div>
+    <div class="field"><label>联系电话（选填）</label><input id="f-phone" placeholder="138 0000 0000" maxlength="20"></div>
+    <div class="sheet-btns">
+      <button class="btn" id="applyBtn">先预览</button>
+      <button class="btn primary" id="genBtn">生成分享链接</button>
+    </div>
+  </div>
+  <div id="resultWrap" class="hidden">
+    <h3 class="sheet-title">请帖已生成</h3>
+    <p class="sheet-tip">复制下面这条链接，转发到群聊或朋友圈即可；亲友打开看到的就是填好的请帖。</p>
+    <div class="link-box" id="linkBox"></div>
+    <div class="sheet-btns">
+      <button class="btn primary" id="copyLinkBtn">复制链接</button>
+      <button class="btn" id="againBtn">继续修改</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ==========================================================
+   内容来源：链接参数 > 本机草稿 > 空模板
+   ========================================================== */
+const KEYMAP = { n:"name", d:"date", w:"weekday", t:"time", a:"address", p:"phone" };
+
+function readParams(){
+  let src = new URLSearchParams(location.search.replace(/^\?/, ""));
+  if (![...src.keys()].length && location.hash.indexOf("?") > -1){
+    src = new URLSearchParams(location.hash.split("?")[1]);
+  }
+  const out = {};
+  Object.keys(KEYMAP).forEach(k => {
+    const v = src.get(k);
+    if (v) out[KEYMAP[k]] = v.trim();
+  });
+  return out;
+}
+
+const saved = (() => {
+  try { return JSON.parse(localStorage.getItem("qjq_data") || "null") || {}; }
+  catch (e) { return {}; }
+})();
+
+const params = readParams();
+const DATA = Object.assign({}, saved, params);
+const isBlankTemplate = Object.keys(params).length === 0;
+
+function weekdayOf(str){
+  const m = String(str).match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);
+  if (!m) return "";
+  const dt = new Date(+m[1], +m[2] - 1, +m[3]);
+  if (isNaN(dt.getTime())) return "";
+  return "星期" + "日一二三四五六".charAt(dt.getDay());
+}
+
+function render(){
+  if (!DATA.weekday && DATA.date) DATA.weekday = weekdayOf(DATA.date);
+
+  document.querySelectorAll("[data-key]").forEach(el => {
+    const key = el.dataset.key;
+    if (key === "date") return;
+    const val = (DATA[key] || "").trim();
+    if (!val) return;
+    el.textContent = val;
+    el.classList.remove("dim");
+  });
+
+  const dateText = DATA.date
+    ? DATA.date + (DATA.weekday ? "　" + DATA.weekday : "")
+    : "";
+  document.querySelectorAll("#dateVal,#dateVal2").forEach(el => {
+    if (!dateText) return;
+    el.textContent = dateText;
+    el.classList.remove("dim");
+  });
+
+  /* 电话：填了才显示这一行 */
+  const prow = document.getElementById("phoneRow");
+  if (prow) prow.classList.toggle("hidden", !(DATA.phone || "").trim());
+
+  document.querySelectorAll(".sign-sub").forEach(el => {
+    el.style.display = (/携|全家/.test(DATA.name || "")) ? "none" : "";
+  });
+}
+render();
+
+/* ---------- 金屑 ---------- */
+(function petals(){
+  const box = document.getElementById("petals");
+  for (let i = 0; i < 12; i++){
+    const s = document.createElement("span");
+    const size = 3 + Math.random() * 4;
+    s.style.left = (Math.random() * 100).toFixed(1) + "%";
+    s.style.width = size + "px";
+    s.style.height = size + "px";
+    s.style.opacity = (0.2 + Math.random() * 0.4).toFixed(2);
+    s.style.animationDuration = (10 + Math.random() * 9).toFixed(1) + "s";
+    s.style.animationDelay = (-Math.random() * 12).toFixed(1) + "s";
+    box.appendChild(s);
+  }
+})();
+
+/* ---------- 滚动入场由纯 CSS 完成；底部条按滚动位置显隐 ---------- */
+const dock = document.getElementById("dock");
+const coverEl = document.querySelector(".cover");
+function syncDock(){
+  const h = coverEl ? coverEl.getBoundingClientRect().height : window.innerHeight;
+  dock.classList.toggle("show", window.scrollY > h * 0.55);
+}
+window.addEventListener("scroll", syncDock, { passive: true });
+window.addEventListener("resize", syncDock);
+syncDock();
+
+/* ---------- 吐司 ---------- */
+const toast = document.getElementById("toast");
+let toastTimer = null;
+function say(msg){
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 1900);
+}
+
+/* ---------- 复制地址 & 地图 ---------- */
+async function copyAddress(){
+  const text = (DATA.address || "").trim();
+  if (!text){ say("地址尚未填写"); return; }
+  try{
+    if (navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(text);
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+    }
+    say("地址已复制，可直接粘贴导航");
+  } catch(e){
+    say("复制失败，请长按文字手动复制");
+  }
+}
+document.querySelectorAll("[data-copy]").forEach(el => el.addEventListener("click", copyAddress));
+
+document.querySelectorAll("[data-map]").forEach(el => {
+  el.addEventListener("click", e => {
+    const text = (DATA.address || "").trim();
+    if (!text){ e.preventDefault(); say("地址尚未填写"); return; }
+    el.href = "https://uri.amap.com/search?keyword=" + encodeURIComponent(text) + "&src=doubao&callnative=1";
+  });
+});
+
+/* ---------- 填写面板 ---------- */
+const fab        = document.getElementById("editFab");
+const mask       = document.getElementById("mask");
+const sheet      = document.getElementById("sheet");
+const formWrap   = document.getElementById("formWrap");
+const resultWrap = document.getElementById("resultWrap");
+const linkBox    = document.getElementById("linkBox");
+
+const FIELDS = {
+  name:    document.getElementById("f-name"),
+  date:    document.getElementById("f-date"),
+  time:    document.getElementById("f-time"),
+  address: document.getElementById("f-address"),
+  phone:   document.getElementById("f-phone")
+};
+
+if (isBlankTemplate) fab.classList.add("show");
+
+function fillForm(){
+  Object.keys(FIELDS).forEach(k => { FIELDS[k].value = DATA[k] || ""; });
+}
+function pullForm(){
+  Object.keys(FIELDS).forEach(k => { DATA[k] = FIELDS[k].value.trim(); });
+  DATA.weekday = weekdayOf(DATA.date) || DATA.weekday || "";
+  try { localStorage.setItem("qjq_data", JSON.stringify(DATA)); } catch(e){}
+}
+function openSheet(){
+  fillForm();
+  formWrap.classList.remove("hidden");
+  resultWrap.classList.add("hidden");
+  mask.classList.add("show");
+  sheet.classList.add("show");
+}
+function closeSheet(){
+  mask.classList.remove("show");
+  sheet.classList.remove("show");
+}
+
+fab.addEventListener("click", openSheet);
+mask.addEventListener("click", closeSheet);
+
+document.getElementById("applyBtn").addEventListener("click", () => {
+  pullForm(); render(); closeSheet(); say("已套用到请帖预览");
+});
+
+document.getElementById("genBtn").addEventListener("click", () => {
+  pullForm(); render();
+  const q = new URLSearchParams();
+  Object.keys(KEYMAP).forEach(k => {
+    const v = (DATA[KEYMAP[k]] || "").trim();
+    if (v) q.set(k, v);
+  });
+  linkBox.textContent = location.origin + location.pathname + "?" + q.toString();
+  formWrap.classList.add("hidden");
+  resultWrap.classList.remove("hidden");
+  sheet.scrollTop = 0;
+});
+
+document.getElementById("copyLinkBtn").addEventListener("click", async () => {
+  const url = linkBox.textContent;
+  try{
+    if (navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(url);
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+    }
+    say("链接已复制，去微信粘贴发送");
+  } catch(e){
+    say("复制失败，请长按链接手动复制");
+  }
+});
+
+document.getElementById("againBtn").addEventListener("click", () => {
+  formWrap.classList.remove("hidden");
+  resultWrap.classList.add("hidden");
+});
+
+/* ---------- 背景音乐 ---------- */
+const bgm = document.getElementById("bgm");
+const bgmBtn = document.getElementById("bgmBtn");
+
+function markBgm(on){ bgmBtn.classList.toggle("on", !!on); }
+
+if (bgm){
+  bgm.volume = 0.5;
+  bgm.addEventListener("play", () => markBgm(true));
+  bgm.addEventListener("pause", () => markBgm(false));
+
+  bgmBtn.addEventListener("click", () => {
+    if (bgm.paused){
+      bgm.play().then(() => markBgm(true)).catch(() => say("音乐加载失败，请检查网络"));
+    } else {
+      bgm.pause();
+      markBgm(false);
+    }
+  });
+
+  /* 先尝试自动播放；被浏览器或微信拦下时，等用户第一次触碰页面再起播 */
+  bgm.play().then(() => markBgm(true)).catch(() => {
+    const kick = () => {
+      bgm.play().then(() => markBgm(true)).catch(() => {});
+      document.removeEventListener("touchstart", kick);
+      document.removeEventListener("click", kick);
+      document.removeEventListener("pointerdown", kick);
+    };
+    document.addEventListener("touchstart", kick, { passive: true });
+    document.addEventListener("pointerdown", kick, { passive: true });
+    document.addEventListener("click", kick);
+  });
+}
+</script>
+</body>
+</html>
